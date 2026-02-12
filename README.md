@@ -1,0 +1,5 @@
+# Personal-Loan-Risk-Analysis
+This project analyzes customer financial behavior using the Bank Personal Loan Modeling dataset from Kaggle. The objective was to identify key factors influencing personal loan acceptance and prepare the data for future predictive modeling.
+The dataset contains 5,000 customer records with 14 features including income, age, mortgage, education, credit card spending, and loan status. A strong class imbalance was identified, with only 9.6% customers accepting the loan.
+Data cleaning involved removing invalid experience values, checking data types, and handling outliers in income, mortgage, and credit card spending. Correlation analysis showed income as the strongest predictor of loan acceptance, followed by CD account ownership and online usage. Additional feature engineering such as income-to-loan ratios was performed to enhance analytical depth.
+Key insights revealed that higher-income, financially active, and digitally engaged customers are more likely to accept personal loans. The dataset was prepared for future classification modeling using imbalance-handling techniques such as SMOTE or class weighting.
